@@ -1,0 +1,18 @@
+name: lingo_breeze
+description: A language learning app UI.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Using Google Fonts for the clean look (optional but recommended)
+  google_fonts: ^6.1.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
